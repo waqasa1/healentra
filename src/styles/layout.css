@@ -1,0 +1,38 @@
+.app-layout {
+  display: flex;
+  height: 100vh;
+  background-color: #001439;
+}
+
+.sidebar {
+  background-color: #001439;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.sidebar > a {
+    color: white;
+    margin: 10px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.sidebar > a:hover{
+    background-color: #2CA8E0   ;
+}
+
+.dashboard-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #F5F5F5;
+  margin: 16px;
+  border-radius: 20px;
+  padding: 0px;
+}

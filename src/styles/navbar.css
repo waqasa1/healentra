@@ -1,0 +1,17 @@
+
+.bell-icon {
+  position: relative;
+  cursor: pointer;
+}
+
+.bell-icon::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 8px;
+  height: 8px;
+  background-color: #2ca8e0;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}

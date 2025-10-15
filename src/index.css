@@ -1,0 +1,15 @@
+*{
+  margin:0;
+  padding:0;
+}
+
+@font-face {
+  font-family: 'Akkurat';
+  src: url('Akkurat.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Akkurat', sans-serif;
+}
